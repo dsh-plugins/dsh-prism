@@ -80,8 +80,8 @@ npm pack --workspaces --pack-destination ../tarballs
 
 | 安装顺序 | 插件包名与版本 | 配置段 | 技术文档（需仓库权限） |
 | --- | --- | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.1.2` | `registry` | [项目记录与主体授权](https://github.com/dsh-plugins/dsh-workspace-registry/blob/main/docs/TECH.md) |
-| 2 | `@dsh-prism/dsh-orchestrator@0.2.1` | `orchestrator` | [工具、模型和持久化](https://github.com/dsh-plugins/dsh-orchestrator/blob/main/docs/TECH.md) |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` | `registry` | [项目记录与主体授权](https://github.com/dsh-plugins/dsh-workspace-registry/blob/main/docs/TECH.md) |
+| 2 | `@dsh-prism/dsh-orchestrator@0.3.0` | `orchestrator` | [工具、模型和持久化](https://github.com/dsh-plugins/dsh-orchestrator/blob/main/docs/TECH.md) |
 | 3 | `@dsh-prism/dsh-mesh-node@0.2.2` | `mesh` | [两端配置和远程执行](https://github.com/dsh-plugins/dsh-mesh-node/blob/main/docs/TECH.md) |
 | 4 | `@dsh-prism/dsh-im-gateway@0.2.0` | `im` | [通道认证、命令和投递](https://github.com/dsh-plugins/dsh-im-gateway/blob/main/docs/TECH.md) |
 | 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` | 由启动器挂载 | [路由、前端组件与只读会话](https://github.com/dsh-plugins/dsh-concierge-ui/blob/main/docs/TECH.md) |

@@ -16,8 +16,8 @@ In the sidebar, go to **Plugins → Add plugin**. Enter each npm package and ver
 
 | Order | Package and version |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.1.2` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.3.0` |
 | 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
 | 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
 | 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |
@@ -234,6 +234,6 @@ Next: [Using the conversation](./chat.md) · [Set up a messaging account](./im.m
 
 ## Troubleshooting
 
-- **"This package declares no bundle" during plugin installation**: Double-check that you entered the exact package name and version from the table in Step 1 (for example, `@dsh-prism/dsh-workspace-registry@0.1.2`), and click **Enable now** after installing each plugin.
+- **"This package declares no bundle" during plugin installation**: Double-check that you entered the exact package name and version from the table in Step 1 (for example, `@dsh-prism/dsh-workspace-registry@0.2.0`), and click **Enable now** after installing each plugin.
 - If **Prism** is missing from the sidebar after you enable all seven plugins, reload the DSH browser tab.
 - **Folder picker stays on the previous directory after typing a path**: Click **Edit path** again, confirm the breadcrumb shows your target folder at the end, and then click **Open**.

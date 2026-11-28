@@ -8,8 +8,8 @@ Mit Prism müssen Sie nicht mehr zwischen Projektordnern hin- und herspringen. S
 
 | Reihenfolge | Paket und Version |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.1.2` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.3.0` |
 | 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
 | 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
 | 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |

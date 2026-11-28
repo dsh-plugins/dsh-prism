@@ -16,8 +16,8 @@
 
 | 安装顺序 | npm 包名及版本 |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.1.2` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.3.0` |
 | 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
 | 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
 | 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |
@@ -234,6 +234,6 @@ npm pack
 
 ## 常见问题
 
-- **安装插件时提示“这个包没有声明组合包”**：请核对是否按第 1 步表格填写了带版本号的完整包名（例如 `@dsh-prism/dsh-workspace-registry@0.1.2`），并在每次安装后点击 **立即启用**。
+- **安装插件时提示“这个包没有声明组合包”**：请核对是否按第 1 步表格填写了带版本号的完整包名（例如 `@dsh-prism/dsh-workspace-registry@0.2.0`），并在每次安装后点击 **立即启用**。
 - 如果启用七个插件后侧栏仍没有显示 **棱镜**，刷新一次 DSH 浏览器标签页。
 - **在目录选择器输入路径后，页面仍停留在原目录**：再点一次 **编辑路径** 输入目标路径，确认路径栏末尾已经变成目标文件夹名后再点 **打开**。

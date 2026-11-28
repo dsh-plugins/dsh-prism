@@ -31,8 +31,8 @@
 
 | 安装顺序 | 包名及版本 | 负责什么 |
 | --- | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.1.2` | 管理可用的项目信息与访问授权。 |
-| 2 | `@dsh-prism/dsh-orchestrator@0.2.1` | 负责对话理解、任务拆解与跨会话协调。 |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` | 管理可用的项目信息与访问授权。 |
+| 2 | `@dsh-prism/dsh-orchestrator@0.3.0` | 负责对话理解、任务拆解与跨会话协调。 |
 | 3 | `@dsh-prism/dsh-mesh-node@0.2.2` | 在项目所在的设备上实际运行任务。 |
 | 4 | `@dsh-prism/dsh-im-gateway@0.2.0` | 连接 Telegram、微信、飞书等即时通讯私聊入口。 |
 | 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` | 提供棱镜对话界面、任务状态卡与配置页面。 |
