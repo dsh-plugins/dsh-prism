@@ -37,7 +37,7 @@ Every role runs inside a formal DSH session behind a Subagent Provider, and the 
 | Tier | Workspace & Context | Responsibility & Ceiling |
 | --- | --- | --- |
 | **L1 (Conversation)** | Bound to the configured default project | Greets the user, queries authorized project metadata from `dsh-workspace-registry`, chooses the target project and L2 model, and delegates. **No file read/write or shell execution tools.** |
-| **L2 (Planning)** | Runs in the target project selected by L1 | Breaks down the task, dynamically chooses L3 models, dispatches execution steps, and can narrow L3 tool budgets. L2 can also send messages to authorized peers in the same Room. |
+| **L2 (Planning)** | Runs in the workspace specified by L1 | Can directly use native tools within the project's authorized scope to read and modify files and execute commands. It can also dynamically choose L3 models, dispatch independent steps, and further narrow L3 permissions. L2 can also send messages to authorized peers in the same Room. |
 | **L3 (Execution)** | **Must inherit** its parent L2's node and workspace | Executes concrete steps locally. Available native tools are the intersection of the L3 role ceiling, project policy, and the budget granted by L2. |
 
 ## Silent-by-default messaging and events

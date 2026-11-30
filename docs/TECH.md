@@ -12,7 +12,7 @@
    用户关心的是「做成一件事」，而非「代码在哪台机器的哪个目录」。系统通过单一对话流（`dsh-concierge-ui`）与 IM 入口（`dsh-im-gateway`）屏蔽工作区、路径与多机拓扑，将一句自然语言折射为后台多层协作；同时保留只读旁路检视能力，做到「平时零打扰，排查全透明」。
 
 2. **严格权限天花板与上下文洁癖（Strict Isolation）**
-   越靠近用户的层级，权限越克制、上下文越干净。系统采用「L1 交互 → L2 规划 → L3 执行」三层隔离：L1 绑定配置中的默认工作区，被彻底剥离文件读写与终端执行能力，只保留项目元数据检索（`query_projects`）与任务派发权——既守住 IM/Web 入口的越权与注入底线，也隔绝底层海量代码与日志对路由层注意力的污染。
+   越靠近用户的层级，权限越克制、上下文越干净。系统采用「L1 交互 → L2 规划与执行 → L3 执行」三层隔离：L1 绑定配置中的默认工作区，被彻底剥离文件读写与终端执行能力，只保留项目元数据检索（`query_projects`）与任务派发权，既守住 IM/Web 入口的越权与注入底线，也隔绝底层海量代码与日志对路由层注意力的污染。L2 在 L1 指定的工作区中运行，可在项目授权范围内直接使用原生工具完成文件读取、修改和命令执行，也可动态选择 L3 模型派发独立步骤并进一步收窄 L3 权限。
 
 3. **默认静默，显式发信（Silent-by-Default Actor）**
    打破传统大模型「有问必答、吐字即输出」的同步对话范式。L1 的自然语言生成仅作为内部思考，向用户输出可见内容必须显式调用 `send_user`。L1 与 L2、L2 与 L3 之间通过 `send_child` / `send_parent` 经持久队列双向主动发信，配合 `report_progress` / `get_progress` 与子任务终态的 `task_settled` 事件，使智能体具备异步事件处理、主动保持沉默与多任务并行协调的能力。
@@ -81,7 +81,7 @@ npm pack --workspaces --pack-destination ../tarballs
 | 安装顺序 | 插件包名与版本 | 配置段 | 技术文档（需仓库权限） |
 | --- | --- | --- | --- |
 | 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` | `registry` | [项目记录与主体授权](https://github.com/dsh-plugins/dsh-workspace-registry/blob/main/docs/TECH.md) |
-| 2 | `@dsh-prism/dsh-orchestrator@0.3.0` | `orchestrator` | [工具、模型和持久化](https://github.com/dsh-plugins/dsh-orchestrator/blob/main/docs/TECH.md) |
+| 2 | `@dsh-prism/dsh-orchestrator@0.3.1` | `orchestrator` | [工具、模型和持久化](https://github.com/dsh-plugins/dsh-orchestrator/blob/main/docs/TECH.md) |
 | 3 | `@dsh-prism/dsh-mesh-node@0.2.2` | `mesh` | [两端配置和远程执行](https://github.com/dsh-plugins/dsh-mesh-node/blob/main/docs/TECH.md) |
 | 4 | `@dsh-prism/dsh-im-gateway@0.2.0` | `im` | [通道认证、命令和投递](https://github.com/dsh-plugins/dsh-im-gateway/blob/main/docs/TECH.md) |
 | 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` | 由启动器挂载 | [路由、前端组件与只读会话](https://github.com/dsh-plugins/dsh-concierge-ui/blob/main/docs/TECH.md) |

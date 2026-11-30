@@ -18,7 +18,7 @@ Fünf Plugins (`dsh-concierge-ui`, `dsh-workspace-registry`, `dsh-orchestrator`,
 | Rolle | Arbeitsbereich | Aufgabe und Befugnisse |
 | --- | --- | --- |
 | **L1** | Konfiguriertes Standardprojekt | Nimmt Anfragen entgegen, liest autorisierte Projekt-Metadaten über `dsh-workspace-registry`, wählt Zielprojekt und L2-Modell. **Keine Datei- oder Terminal-Tools.** |
-| **L2** | Zielprojekt von L1 | Plant im Projekt, wählt L3-Modelle dynamisch aus, vergibt Einzelschritte und kann Werkzeugbudgets weiter einschränken. L2 kann auch Nachrichten an berechtigte Mitglieder desselben Rooms senden. |
+| **L2** | Von L1 festgelegter Arbeitsbereich | Kann native Werkzeuge im Rahmen der Projektberechtigungen direkt nutzen, um Dateien zu lesen und zu ändern sowie Befehle auszuführen. L2 kann außerdem dynamisch L3-Modelle auswählen, unabhängige Schritte delegieren und die L3-Berechtigungen weiter einschränken. L2 kann auch Nachrichten an berechtigte Mitglieder desselben Rooms senden. |
 | **L3** | **Erbt zwingend** Knoten und Arbeitsbereich von L2 | Führt Schritte lokal aus. Verfügbare Tools sind die Schnittmenge aus L3-Rolle, Projekt-Policy und L2-Budget. |
 
 ## Nachrichten und Abschlussereignisse

@@ -17,7 +17,7 @@ In the sidebar, go to **Plugins → Add plugin**. Enter each npm package and ver
 | Order | Package and version |
 | --- | --- |
 | 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.3.0` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.3.1` |
 | 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
 | 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
 | 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |

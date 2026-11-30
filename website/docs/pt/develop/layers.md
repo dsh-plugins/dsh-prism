@@ -18,7 +18,7 @@ Cinco plugins (`dsh-concierge-ui`, `dsh-workspace-registry`, `dsh-orchestrator`,
 | Função | Espaço de trabalho | Responsabilidade e limites |
 | --- | --- | --- |
 | **L1** | Projeto padrão | Atende o usuário, consulta metadados autorizados em `dsh-workspace-registry`, escolhe projeto destino e modelo L2. **Sem acesso a arquivos ou terminal.** |
-| **L2** | Projeto escolhido por L1 | Planeja no projeto, escolhe modelos L3, delega etapas e pode restringir ainda mais as ferramentas. L2 também pode enviar mensagens a membros autorizados do mesmo Room. |
+| **L2** | Espaço de trabalho especificado por L1 | Pode usar diretamente ferramentas nativas dentro do escopo autorizado do projeto para ler e modificar arquivos e executar comandos. Também pode escolher dinamicamente modelos L3, delegar etapas independentes e restringir ainda mais as permissões de L3. L2 também pode enviar mensagens a membros autorizados do mesmo Room. |
 | **L3** | **Herda obrigatoriamente** nó e espaço de L2 | Executa localmente dentro da interseção entre função L3, política do projeto e orçamento de L2. |
 
 ## Mensagens e conclusão
