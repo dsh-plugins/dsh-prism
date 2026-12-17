@@ -1,7 +1,7 @@
 {
-  "dsh-workspace-registry": "35f2063546441e771c05466756e06bf80bde2541",
-  "dsh-orchestrator": "436c35b0c4a4aafea5aa6c306f5554c6f7fcb794",
-  "dsh-mesh-node": "78bc152b7a68745067628eb2904466407e1df7c2",
-  "dsh-concierge-ui": "9704650a2529e443818184efdb553b47fa1060ec",
-  "dsh-im-gateway": "84d7c61f860fb0eb52168b3fdbeee46c240519d8"
+  "dsh-workspace-registry": "b5ae6aabd51c7ff679990bf2850052e01bf0fcbe",
+  "dsh-orchestrator": "570a8b863315a7d72b72d3a82910d278efd6e6f2",
+  "dsh-mesh-node": "8d05a9d38206c7f0c0ff174e4d02d925a3282f36",
+  "dsh-concierge-ui": "c469cb590134217cab947074a33cbe909445829c",
+  "dsh-im-gateway": "82f3ee2a49816982b693156bbe094b10233fe5ba"
 }

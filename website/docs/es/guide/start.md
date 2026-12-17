@@ -1,6 +1,6 @@
 # Inicio rápido
 
-Con Prism no hace falta ir saltando de una carpeta a otra: pides lo que necesitas en un único chat y él consulta varios proyectos a la vez para entregarte el resumen. Puedes ver la guía ilustrada paso a paso en [inglés](/guide/start) o en [chino](/zh/guide/start) (DeepSeek Harness `0.2.3-alpha.2`).
+Con Prism no hace falta ir saltando de una carpeta a otra: pides lo que necesitas en un único chat y él consulta varios proyectos a la vez para entregarte el resumen. Puedes ver la guía ilustrada paso a paso en [inglés](/guide/start) o en [chino](/zh/guide/start) (DeepSeek Harness `0.3.0-rc.3`).
 
 ## 1. Instala los siete plugins
 
@@ -8,13 +8,13 @@ En DSH, abre **Plugins → Add plugin** e instala los siete paquetes de la tabla
 
 | Orden | Paquete y versión |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.3.1` |
-| 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
-| 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
-| 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |
-| 6 | `@dsh-prism/dsh-memory@0.3.1` |
-| 7 | `@dsh-prism/dsh-triggers@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.3.1` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.4.0` |
+| 3 | `@dsh-prism/dsh-mesh-node@0.3.0` |
+| 4 | `@dsh-prism/dsh-im-gateway@0.3.0` |
+| 5 | `@dsh-prism/dsh-concierge-ui@0.3.0` |
+| 6 | `@dsh-prism/dsh-memory@0.4.0` |
+| 7 | `@dsh-prism/dsh-triggers@0.3.0` |
 
 <details>
 <summary>Compilar el orquestador probado desde el código fuente</summary>

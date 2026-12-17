@@ -2,7 +2,7 @@
 
 用上棱镜之后，你不用再自己切换工作区、记住每个文件夹在哪。这篇指南带你从头完成一次配置，并在同一个聊天窗口里同时让两个项目（`harbor-books` 书店和 `lantern-cafe` 咖啡馆）各自核对活动信息，最后汇总给你。
 
-本指南基于 DeepSeek Harness `0.2.3-alpha.2`。你可以直接使用自己的项目目录，也可以下载仓库自带的两个示例目录：[查看 GitHub 示例目录](https://github.com/dsh-plugins/dsh-prism/tree/main/docs/examples)。
+本指南基于 DeepSeek Harness `0.3.0-rc.3`。你可以直接使用自己的项目目录，也可以下载仓库自带的两个示例目录：[查看 GitHub 示例目录](https://github.com/dsh-plugins/dsh-prism/tree/main/docs/examples)。
 
 ## 1. 安装七个必需的棱镜插件
 
@@ -16,13 +16,13 @@
 
 | 安装顺序 | npm 包名及版本 |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.3.1` |
-| 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
-| 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
-| 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |
-| 6 | `@dsh-prism/dsh-memory@0.3.1` |
-| 7 | `@dsh-prism/dsh-triggers@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.3.1` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.4.0` |
+| 3 | `@dsh-prism/dsh-mesh-node@0.3.0` |
+| 4 | `@dsh-prism/dsh-im-gateway@0.3.0` |
+| 5 | `@dsh-prism/dsh-concierge-ui@0.3.0` |
+| 6 | `@dsh-prism/dsh-memory@0.4.0` |
+| 7 | `@dsh-prism/dsh-triggers@0.3.0` |
 
 <details>
 <summary>从源码构建实测版编排器</summary>
@@ -234,6 +234,6 @@ npm pack
 
 ## 常见问题
 
-- **安装插件时提示“这个包没有声明组合包”**：请核对是否按第 1 步表格填写了带版本号的完整包名（例如 `@dsh-prism/dsh-workspace-registry@0.2.0`），并在每次安装后点击 **立即启用**。
+- **安装插件时提示“这个包没有声明组合包”**：请核对是否按第 1 步表格填写了带版本号的完整包名（例如 `@dsh-prism/dsh-workspace-registry@0.3.1`），并在每次安装后点击 **立即启用**。
 - 如果启用七个插件后侧栏仍没有显示 **棱镜**，刷新一次 DSH 浏览器标签页。
 - **在目录选择器输入路径后，页面仍停留在原目录**：再点一次 **编辑路径** 输入目标路径，确认路径栏末尾已经变成目标文件夹名后再点 **打开**。

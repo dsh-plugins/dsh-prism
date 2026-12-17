@@ -1,6 +1,6 @@
 # クイックスタート
 
-Prism を使えば、プロジェクトごとにワークスペースを行き来する必要はありません。1 つのチャットから複数のプロジェクトにまとめて確認を依頼し、結果を整理して受け取れます。画像付きの詳細ガイドは[英語版](/guide/start)および[中国語版](/zh/guide/start)をご覧ください（DeepSeek Harness `0.2.3-alpha.2` 対応）。
+Prism を使えば、プロジェクトごとにワークスペースを行き来する必要はありません。1 つのチャットから複数のプロジェクトにまとめて確認を依頼し、結果を整理して受け取れます。画像付きの詳細ガイドは[英語版](/guide/start)および[中国語版](/zh/guide/start)をご覧ください（DeepSeek Harness `0.3.0-rc.3` 対応）。
 
 ## 1. 必須の 7 つのプラグインをインストール
 
@@ -8,13 +8,13 @@ DSH の **Plugins → Add plugin** から、下の表のパッケージを順番
 
 | 順序 | パッケージ名とバージョン |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.3.1` |
-| 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
-| 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
-| 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |
-| 6 | `@dsh-prism/dsh-memory@0.3.1` |
-| 7 | `@dsh-prism/dsh-triggers@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.3.1` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.4.0` |
+| 3 | `@dsh-prism/dsh-mesh-node@0.3.0` |
+| 4 | `@dsh-prism/dsh-im-gateway@0.3.0` |
+| 5 | `@dsh-prism/dsh-concierge-ui@0.3.0` |
+| 6 | `@dsh-prism/dsh-memory@0.4.0` |
+| 7 | `@dsh-prism/dsh-triggers@0.3.0` |
 
 <details>
 <summary>検証済みのオーケストレーターをソースからビルドする</summary>

@@ -1,6 +1,6 @@
 # Schnellstart
 
-Mit Prism müssen Sie nicht mehr zwischen Projektordnern hin- und herspringen. Sie stellen eine Anfrage in einem einzigen Chat, und Prism prüft mehrere Projekte gleichzeitig und fasst die Ergebnisse zusammen. Die bebilderte Schritt-für-Schritt-Anleitung finden Sie auf [Englisch](/guide/start) und [Chinesisch](/zh/guide/start) (DeepSeek Harness `0.2.3-alpha.2`).
+Mit Prism müssen Sie nicht mehr zwischen Projektordnern hin- und herspringen. Sie stellen eine Anfrage in einem einzigen Chat, und Prism prüft mehrere Projekte gleichzeitig und fasst die Ergebnisse zusammen. Die bebilderte Schritt-für-Schritt-Anleitung finden Sie auf [Englisch](/guide/start) und [Chinesisch](/zh/guide/start) (DeepSeek Harness `0.3.0-rc.3`).
 
 ## 1. Plugins installieren
 
@@ -8,13 +8,13 @@ Mit Prism müssen Sie nicht mehr zwischen Projektordnern hin- und herspringen. S
 
 | Reihenfolge | Paket und Version |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.3.1` |
-| 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
-| 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
-| 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |
-| 6 | `@dsh-prism/dsh-memory@0.3.1` |
-| 7 | `@dsh-prism/dsh-triggers@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.3.1` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.4.0` |
+| 3 | `@dsh-prism/dsh-mesh-node@0.3.0` |
+| 4 | `@dsh-prism/dsh-im-gateway@0.3.0` |
+| 5 | `@dsh-prism/dsh-concierge-ui@0.3.0` |
+| 6 | `@dsh-prism/dsh-memory@0.4.0` |
+| 7 | `@dsh-prism/dsh-triggers@0.3.0` |
 
 <details>
 <summary>Getesteten Orchestrator aus dem Quellcode bauen</summary>

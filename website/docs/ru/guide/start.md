@@ -1,6 +1,6 @@
 # Быстрый старт
 
-С Prism не нужно переключаться между папками проектов вручную: вы пишете один запрос в общем чате, а он проверяет сразу несколько проектов и собирает итоговый ответ. Иллюстрированные руководства доступны на [английском](/guide/start) и [китайском](/zh/guide/start) языках (DeepSeek Harness `0.2.3-alpha.2`).
+С Prism не нужно переключаться между папками проектов вручную: вы пишете один запрос в общем чате, а он проверяет сразу несколько проектов и собирает итоговый ответ. Иллюстрированные руководства доступны на [английском](/guide/start) и [китайском](/zh/guide/start) языках (DeepSeek Harness `0.3.0-rc.3`).
 
 ## 1. Установите семь обязательных плагинов
 
@@ -8,13 +8,13 @@
 
 | Порядок | Пакет и версия |
 | --- | --- |
-| 1 | `@dsh-prism/dsh-workspace-registry@0.2.0` |
-| 2 | `@dsh-prism/dsh-orchestrator@0.3.1` |
-| 3 | `@dsh-prism/dsh-mesh-node@0.2.2` |
-| 4 | `@dsh-prism/dsh-im-gateway@0.2.0` |
-| 5 | `@dsh-prism/dsh-concierge-ui@0.2.2` |
-| 6 | `@dsh-prism/dsh-memory@0.3.1` |
-| 7 | `@dsh-prism/dsh-triggers@0.2.1` |
+| 1 | `@dsh-prism/dsh-workspace-registry@0.3.1` |
+| 2 | `@dsh-prism/dsh-orchestrator@0.4.0` |
+| 3 | `@dsh-prism/dsh-mesh-node@0.3.0` |
+| 4 | `@dsh-prism/dsh-im-gateway@0.3.0` |
+| 5 | `@dsh-prism/dsh-concierge-ui@0.3.0` |
+| 6 | `@dsh-prism/dsh-memory@0.4.0` |
+| 7 | `@dsh-prism/dsh-triggers@0.3.0` |
 
 <details>
 <summary>Соберите проверенную версию оркестратора из исходного кода</summary>

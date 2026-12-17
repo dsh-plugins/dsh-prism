@@ -4,7 +4,7 @@
 
 ## 长期记忆与事件
 
-长期记忆 (`@dsh-prism/dsh-memory@0.3.1`) 和事件触发器 (`@dsh-prism/dsh-triggers@0.2.1`) 都是[快速开始](../website/docs/zh/guide/start.md)中的必需插件。在同一个 DSH 配置档的 **插件 → 添加插件** 中输入完整包名与版本，安装后选择 **立即启用**。
+长期记忆 (`@dsh-prism/dsh-memory@0.4.0`) 和事件触发器 (`@dsh-prism/dsh-triggers@0.3.0`) 都是[快速开始](../website/docs/zh/guide/start.md)中的必需插件。在同一个 DSH 配置档的 **插件 → 添加插件** 中输入完整包名与版本，安装后选择 **立即启用**。
 
 快速开始使用远程嵌入模型。在 **设置 → 棱镜/记忆 → 远程 API** 中将 `EMBEDDINGS_BASE_URL` 的值填到 **BASE_URL**，将 `EMBEDDINGS_API_KEY` 的值填到 **API_KEY**，并将 **MODEL_ID** 设为 `BAAI/bge-large-zh-v1.5`。确认绑定后，等待读取模型的向量维度并完成初始化。
 
@@ -47,7 +47,7 @@ L1 用已有的 `event_add` 和 `event_remove` 管理订阅。以下示例监听
 
 ### 在设置中配对
 
-按[快速开始](../website/docs/zh/guide/start.md)在两台设备上启用棱镜插件。更新已有安装时，请使用指南中列出的 `@dsh-prism/dsh-concierge-ui@0.2.2` 和 `@dsh-prism/dsh-mesh-node@0.2.2` 与编排器版本。打开 **设置 → 棱镜/连接**。两台设备使用同一个信令服务，复制一台生成的连接码到另一台，在两端点击 **连接**。先连接的一方最多等待 10 分钟。设备配对成功后保存对方的公钥，重启时自动重新建立连接。解除配对会关闭数据通道并撤销该对设备的信令转发权限。
+按[快速开始](../website/docs/zh/guide/start.md)在两台设备上启用棱镜插件。更新已有安装时，请使用指南中列出的 `@dsh-prism/dsh-concierge-ui@0.3.0` 和 `@dsh-prism/dsh-mesh-node@0.3.0` 与编排器版本。打开 **设置 → 棱镜/连接**。两台设备使用同一个信令服务，复制一台生成的连接码到另一台，在两端点击 **连接**。先连接的一方最多等待 10 分钟。设备配对成功后保存对方的公钥，重启时自动重新建立连接。解除配对会关闭数据通道并撤销该对设备的信令转发权限。
 
 使用自托管信令时，启用 **作为服务端 → 信令服务器**，配置监听地址、端口和证书后保存。对外使用证书匹配的 `wss://` 地址，默认端口为 `8443/TCP`。同机测试可单独开启 `127.0.0.1:8080/WS`。信令 URL 省略路径时使用 `/prism/mesh/signaling/v2`。
 
@@ -65,7 +65,7 @@ L1 用已有的 `event_add` 和 `event_remove` 管理订阅。以下示例监听
 
 ### 使用静态信令与节点配置
 
-每台设备使用 Node 24、唯一 `nodeId` 和独立的 Ed25519 密钥。把 PKCS#8 PEM 私钥全文写入 `webrtc.privateKeyEnv` 指向的环境变量。公钥用 SPKI DER 的 base64url 文本登记到信令服务及对端 `peers[].publicKey`。信令配置包含 `host`、`port`、`certFile`、`keyFile` 和 `nodes`（节点 ID 到公钥的映射）。用 `dsh-mesh-node` 0.2.2 提供的 `dsh-prism-mesh-signaling --config signaling.json` 启动 TLS 信令。
+每台设备使用 Node 24、唯一 `nodeId` 和独立的 Ed25519 密钥。把 PKCS#8 PEM 私钥全文写入 `webrtc.privateKeyEnv` 指向的环境变量。公钥用 SPKI DER 的 base64url 文本登记到信令服务及对端 `peers[].publicKey`。信令配置包含 `host`、`port`、`certFile`、`keyFile` 和 `nodes`（节点 ID 到公钥的映射）。用 `dsh-mesh-node` 0.3.0 提供的 `dsh-prism-mesh-signaling --config signaling.json` 启动 TLS 信令。
 
 以下为执行设备的 Profile 补丁。协调端需反向登记 `worker` 公钥。私有信令 CA 可用 `signalingCaFile` 指定。
 
